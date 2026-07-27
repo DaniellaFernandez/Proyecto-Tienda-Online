@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $producto = $_POST["producto"];
     $cantidad = $_POST["cantidad"];
 
-    $mensaje = "Pedido registrado correctamente.";
+  $mensaje = "Pedido registrado correctamente. Gracias por su compra.";
 
 }
 
