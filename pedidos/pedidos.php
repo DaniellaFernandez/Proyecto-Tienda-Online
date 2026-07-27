@@ -41,8 +41,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <h1>Tienda Online</h1>
 
     <p class="subtitulo">
-        Gestión de pedidos
-    </p>
+    Gestión de pedidos y seguimiento de compras
+</p>
 
     <?php
 
