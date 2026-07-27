@@ -1,0 +1,156 @@
+/* =====================================================
+   Hoja de estilos
+   Proyecto: Tienda Online
+   Descripción:
+   Estilos para el módulo de gestión de pedidos.
+   ===================================================== */
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #f9f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.contenedor{
+
+    width: 650px;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+
+}
+
+.contenedor:hover{
+
+    transform: translateY(-2px);
+
+}
+
+h1{
+
+    color: #BD39AB;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+
+.subtitulo{
+
+    text-align: center;
+    color: #79216d;
+    margin-bottom: 30px;
+    font-size: 18px;
+
+}
+
+label{
+
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #79216d;
+
+}
+
+input{
+
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: inherit;
+
+}
+
+input:focus{
+
+    outline: none;
+    border-color: #BD39AB;
+
+}
+
+input[type="submit"]{
+
+    background-color: #BD39AB;
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+
+}
+
+input[type="submit"]:hover{
+
+    background-color: #ca6dbe;
+
+}
+
+.mensaje{
+
+    text-align: center;
+    background-color: #f8dff4;
+    color: #79216d;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #e8b5df;
+    margin-bottom: 20px;
+
+}
+
+.boton{
+
+    display: inline-block;
+    width: 100%;
+    padding: 14px;
+    background-color: #BD39AB;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: 0.2s;
+
+}
+
+.boton:hover{
+
+    background-color: #ca6dbe;
+
+}
+
+.volver{
+
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #BD39AB;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.volver:hover{
+
+    text-decoration: underline;
+
+}
